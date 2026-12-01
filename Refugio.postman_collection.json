@@ -1,0 +1,110 @@
+{
+  "info": {
+    "name": "Refugio de mascotas",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000"
+    }
+  ],
+  "item": [
+    {
+      "name": "Listar",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/mascotas"
+      }
+    },
+    {
+      "name": "Buscar",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/mascotas?buscar=Perro"
+      }
+    },
+    {
+      "name": "Detalle",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/mascotas/1"
+      }
+    },
+    {
+      "name": "No existe",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/mascotas/999999"
+      }
+    },
+    {
+      "name": "Registrar mascota",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/mascotas",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nombre\": \"Pedro\",\n  \"especie\": \"Perro\",\n  \"edad\": 2,\n  \"tamano\": \"Mediano\",\n  \"estadoSalud\": \"Vacunado\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Solicitud",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/solicitudes",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"mascotaId\": 1,\n  \"nombre\": \"Persona de prueba\",\n  \"correo\": \"prueba@example.com\",\n  \"telefono\": \"0991234567\",\n  \"motivo\": \"Tengo espacio y tiempo para cuidar a la mascota.\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Solicitud inválida",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/solicitudes",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"mascotaId\": 1\n}"
+        }
+      }
+    },
+    {
+      "name": "Solicitud de mascota adoptada (ajustar ID)",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/solicitudes",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"mascotaId\": 7,\n  \"nombre\": \"Persona de prueba\",\n  \"correo\": \"prueba@example.com\",\n  \"telefono\": \"0991234567\",\n  \"motivo\": \"Tengo espacio y tiempo para cuidar a la mascota.\"\n}"
+        }
+      }
+    }
+  ]
+}

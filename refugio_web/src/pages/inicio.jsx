@@ -1,0 +1,7 @@
+import { Link } from 'react-router-dom';
+function Inicio(){return <section>
+    <p className="ruta">/ Inicio</p><h1>Un hogar cambia una vida.</h1><p className="subtitulo">Somos Refugio Hogar. Rescatamos, cuidamos y buscamos familias responsables para perros y gatos.</p>
+    <div className="panel p-3 p-md-4 row g-4 mx-0 align-items-center"><div className="col-md-6"><h2>Conoce a tu próximo compañero</h2><p>Cada mascota tiene una historia. Tú puedes ser parte de su nuevo comienzo.</p><div className="acciones d-flex flex-wrap gap-2"><Link className="btn btn-dark" to="/mascotas">Ver mascotas disponibles</Link><Link className="btn btn-outline-dark" to="/nuevo">Registrar mascota</Link></div></div><div className="col-md-6"><img className="foto" src="/refugio.svg" alt="Ilustración de un perro y un gato bajo un techo"/></div></div>
+    <section className="mt-4"><h2>Una segunda oportunidad, paso a paso</h2><div className="row g-3"><div className="col-md-4"><article className="panel p-3 h-100"><h3 className="h5">01 · Conoce</h3><p>Explora las mascotas y revisa sus necesidades.</p></article></div><div className="col-md-4"><article className="panel p-3 h-100"><h3 className="h5">02 · Solicita</h3><p>Completa la solicitud de tu mascota elegida.</p></article></div><div className="col-md-4"><article className="panel p-3 h-100"><h3 className="h5">03 · Acompaña</h3><p>El refugio te contactará para continuar.</p></article></div></div></section>
+</section>;}
+export default Inicio;

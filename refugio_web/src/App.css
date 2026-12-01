@@ -1,0 +1,25 @@
+body { background: #fff; color: #242424; font-family: Arial, sans-serif; }
+#root { min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; }
+.container { max-width: 1120px; }
+header, footer, .panel { background: #f0f0f0; }
+header .navbar-brand { font-size: 1.1rem; font-weight: bold; color: #222; }
+.nav-link { color: #303030; font-size: .92rem; padding: .65rem .85rem; }
+.nav-link.active { background: #d2d2d2; font-weight: bold; }
+h1 { font-size: clamp(1.8rem, 4vw, 2.4rem); font-weight: 750; }
+h2 { font-size: 1.35rem; font-weight: 700; }
+.ruta { font-size: .85rem; color: #555; margin-bottom: 1.3rem; }
+.subtitulo { color: #515151; }
+.btn { border-radius: 2px; font-weight: 600; }
+.btn-dark { background: #303030; }
+.btn-outline-dark { background: white; }
+.btn-outline-dark:hover { background: #303030; }
+.card { height: 100%; border-radius: 0; }
+.card-img-top, .foto { width: 100%; object-fit: cover; background: #d8d8d8; }
+.card-img-top { height: 220px; }
+.foto { min-height: 200px; max-height: 420px; aspect-ratio: 4/3; }
+.estado { font-size: .78rem; font-weight: bold; text-transform: uppercase; }
+.form-control, .form-select { border-radius: 2px; border-color: #777; }
+:focus-visible { outline: 3px solid #1555a0 !important; outline-offset: 3px; }
+footer p { margin-bottom: .35rem; font-size: .9rem; }
+@media (max-width: 575px) { header .navbar-brand { width: 100%; } header .nav { width:100%; justify-content:space-between; } .nav-link { padding:.65rem .45rem; } .acciones .btn { width:100%; } .card-img-top { height: 210px; } }
